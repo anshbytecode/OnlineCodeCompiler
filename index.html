@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Online Code Editor — Anshul Bhilare</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <h1>🌐 Online Code Editor</h1>
+  <p class="copyright">
+    © 2025 Anshul Bhilare. All rights reserved.
+  </p>
+</header>
+
+<div class="editor-container">
+  <div class="editor">
+    <h2>HTML</h2>
+    <textarea id="html-code">&lt;h1&gt;Hello World&lt;/h1&gt;</textarea>
+  </div>
+  <div class="editor">
+    <h2>CSS</h2>
+    <textarea id="css-code">h1 { color: blue; }</textarea>
+  </div>
+  <div class="editor">
+    <h2>JavaScript</h2>
+    <textarea id="js-code">console.log("Hello from JS!");</textarea>
+  </div>
+</div>
+
+<button id="runBtn">▶ Run Code</button>
+
+<h2>Live Preview</h2>
+<iframe id="output"></iframe>
+
+<script src="script.js"></script>
+</body>
+</html>
